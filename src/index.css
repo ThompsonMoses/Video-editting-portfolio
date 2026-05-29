@@ -3,9 +3,6 @@
 @theme {
   --font-sans: "DM Sans", system-ui, sans-serif;
   --font-display: "Playfair Display", Georgia, serif;
-  --font-hero: "Plus Jakarta Sans", "DM Sans", sans-serif;
-  --color-bg: #0d0d0d;
-  --color-card: #161616;
 }
 
 html {
@@ -13,7 +10,7 @@ html {
 }
 
 body {
-  font-family: var(--font-sans);
+  font-family: "DM Sans", system-ui, sans-serif;
   background: var(--color-bg);
 }
 
