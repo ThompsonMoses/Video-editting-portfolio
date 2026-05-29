@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FlowCut — Strategic video editing for purpose-driven brands and creators.">
+  <title>FlowCut | Video Editing Agency (Static)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@0,600;0,700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner container">
+      <a href="#" class="navbar__logo">FlowCut</a>
+      <nav class="navbar__links" id="navLinks" aria-label="Main navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="https://cal.com/thompson-moses-xzbacu/30min-content-audit" class="btn btn--outline navbar__cta-mobile" target="_blank" rel="noopener">Book a call</a>
+      </nav>
+      <a href="https://cal.com/thompson-moses-xzbacu/30min-content-audit" class="btn btn--outline navbar__cta" target="_blank" rel="noopener">Book a call</a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <svg class="hero__arc hero__arc--left" viewBox="0 0 200 400" fill="none" aria-hidden="true">
+      <path d="M200 0C120 80 40 200 20 400" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+    </svg>
+    <svg class="hero__arc hero__arc--right" viewBox="0 0 200 400" fill="none" aria-hidden="true">
+      <path d="M0 0C80 80 160 200 180 400" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+    </svg>
+    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&crop=face" alt="" class="hero__figure hero__figure--left hero-animate" style="--delay: 0.8s" width="280" height="360">
+    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=500&fit=crop&crop=face" alt="" class="hero__figure hero__figure--right hero-animate" style="--delay: 0.8s" width="280" height="360">
+    <div class="hero__content">
+      <div class="hero__badge hero-animate" style="--delay: 0s">
+        <span class="hero__badge-dot"></span>
+        Only 5 slots left
+      </div>
+      <h1 class="hero__title hero-animate" style="--delay: 0.2s">Helping Purpose-Driven Brands &amp; Creators Win Hearts with Strategic Video Editing.</h1>
+      <p class="hero__subtitle hero-animate" style="--delay: 0.4s">At FlowCut, I help purpose-driven brands and creators achieve their goals through strategic video editing.</p>
+      <a href="https://cal.com/thompson-moses-xzbacu/30min-content-audit" class="btn btn--primary btn--shimmer hero-animate" style="--delay: 0.6s" target="_blank" rel="noopener">Book a Free Call Now</a>
+    </div>
+  </section>
+
+  <section class="marquee-section" aria-label="Client results">
+    <p class="marquee-section__label">Trusted by 50+ Founders for growing their social media.</p>
+    <div class="marquee-wrapper">
+      <div class="marquee-track" id="marqueeTrack"></div>
+    </div>
+  </section>
+
+  <section class="portfolio" id="work">
+    <div class="container">
+      <span class="section-pill">Short Videos</span>
+      <div class="carousel" data-carousel="short" data-visible="4">
+        <button class="carousel__arrow carousel__arrow--prev" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="carousel__viewport"><div class="carousel__track" id="shortCarousel"></div></div>
+        <button class="carousel__arrow carousel__arrow--next" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+      <span class="section-pill section-pill--spaced">Long Videos</span>
+      <div class="carousel" data-carousel="long" data-visible="3">
+        <button class="carousel__arrow carousel__arrow--prev" aria-label="Previous"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="carousel__viewport"><div class="carousel__track" id="longCarousel"></div></div>
+        <button class="carousel__arrow carousel__arrow--next" aria-label="Next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials" id="testimonials">
+    <h2 class="section-heading">There's a reason people are raving about us.</h2>
+    <div class="testimonials__grid" id="testimonialsGrid"></div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-heading">How We Help You Stand Out.</h2>
+      <div class="services__tabs" role="tablist">
+        <button class="services__tab active" data-tab="short">Short Form</button>
+        <button class="services__tab" data-tab="long">Long Form</button>
+        <button class="services__tab" data-tab="podcast">Podcast Clips</button>
+      </div>
+      <div class="services__panels">
+        <div class="services__panel active services__panel--visible" id="panel-short">
+          <div class="services__panel-inner">
+            <div class="services__text">
+              <h3>Short Form</h3>
+              <p>I craft scroll-stopping short-form videos that grab attention and boost engagement.</p>
+            </div>
+          </div>
+        </div>
+        <div class="services__panel" id="panel-long" hidden>
+          <div class="services__panel-inner">
+            <div class="services__text">
+              <h3>Long Form</h3>
+              <p>I create captivating long-form videos that keep viewers engaged throughout.</p>
+            </div>
+          </div>
+        </div>
+        <div class="services__panel" id="panel-podcast" hidden>
+          <div class="services__panel-inner">
+            <div class="services__text">
+              <h3>Podcast Clips</h3>
+              <p>I craft compelling podcast clips that highlight key moments and drive engagement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="container">
+      <h2 class="section-heading">My 4 Step Process</h2>
+      <p class="section-subheading">Reliable and hassle-free process for your brand success</p>
+      <div class="process__timeline">
+        <div class="process__line"><span class="process__line-fill"></span></div>
+        <div class="process__steps">
+          <div class="process__step reveal" data-delay="0"><span class="process__number">01</span><h3>Send Raw Files</h3><p>Kickstart the project by sharing your raw footage or materials.</p></div>
+          <div class="process__step reveal" data-delay="1"><span class="process__number">02</span><h3>Share Requirements</h3><p>Tell us your vision, preferences, and specific needs.</p></div>
+          <div class="process__step reveal" data-delay="2"><span class="process__number">03</span><h3>I Craft Your Edit</h3><p>I work on your project with creativity and precision.</p></div>
+          <div class="process__step reveal" data-delay="3"><span class="process__number">04</span><h3>Receive the Project</h3><p>Get the polished, high-quality result — ready to go live and shine.</p></div>
+        </div>
+      </div>
+      <div class="process__cta"><a href="https://cal.com/thompson-moses-xzbacu/30min-content-audit" class="btn btn--primary btn--shimmer" target="_blank" rel="noopener">Book a call</a></div>
+    </div>
+  </section>
+
+  <section class="benefits" id="why-us">
+    <div class="container">
+      <h2 class="section-heading">Why choose us?</h2>
+      <div class="benefits__grid">
+        <article class="benefit-card reveal" data-delay="0">
+          <h3>Strategic Storytelling</h3>
+          <p>Craft videos that not only look great but also drive real results.</p>
+        </article>
+        <article class="benefit-card reveal" data-delay="200">
+          <h3>Seamless Experience</h3>
+          <p>Enjoy a smooth process from concept to delivery.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="section-heading">Frequently Asked Questions</h2>
+      <div class="faq__list" id="faqList"></div>
+    </div>
+  </section>
+
+  <section class="closing-cta">
+    <div class="container closing-cta__inner">
+      <h2 class="closing-cta__title">Ready to Grow Your Brand?</h2>
+      <p class="closing-cta__subtitle">Book a free strategy call — no pitch, no pressure.</p>
+      <a href="https://cal.com/thompson-moses-xzbacu/30min-content-audit" class="btn btn--primary btn--shimmer btn--large" target="_blank" rel="noopener">Book a Free Call Now</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#" class="footer__logo">FlowCut</a>
+      <nav class="footer__nav">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <p class="footer__copy">© 2026 FlowCut. All rights reserved.</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
